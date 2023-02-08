@@ -1,4 +1,4 @@
-[@abs-warranty/http-errors - v1.0.3](../README.md) / [Exports](../modules.md) / IAmATeapotError
+[@abs-warranty/http-errors - v1.0.4](../README.md) / [Exports](../modules.md) / IAmATeapotError
 
 # Class: IAmATeapotError
 

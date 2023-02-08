@@ -1,4 +1,4 @@
-@abs-warranty/http-errors - v1.0.3 / [Exports](modules.md)
+@abs-warranty/http-errors - v1.0.4 / [Exports](modules.md)
 
 # Custom HTTP Errors
 
