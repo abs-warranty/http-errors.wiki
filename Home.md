@@ -4,7 +4,6 @@
 
 `yarn add @abs-warranty/http-errors`
 
-
 ## Example Usage: 
 
 ```javascript
@@ -27,3 +26,4 @@ throw new NotFoundError("<yourMessageHere>")
 | EnhanceYourCalmError     | 420         | enhance your calm     | Custom error denoting the user must enhance their frickin' calm, maaaan. 🌿 |
 | UnprocessableEntityError | 422         | unprocessable entity  | Custom error denoting an unprocessable entity                              |
 | InternalServerError      | 500         | internal server error | Custom error denoting an internal server error                             |
+..
