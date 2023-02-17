@@ -1,4 +1,11 @@
-## @abs-warranty/http-errors - v1.0.6
+## @abs-warranty/http-errors - v2.0.0
 
 - [Home](../wiki/Home)
-- [Exports](../wiki/Exports)
+
+### Modules
+
+- [http-errors](../wiki/http-errors)
+- [middleware](../wiki/middleware)
+- [middleware/axios-error-handler](../wiki/middleware.axios-error-handler)
+- [middleware/error-handler](../wiki/middleware.error-handler)
+- [middleware/not-found-handler](../wiki/middleware.not-found-handler)
