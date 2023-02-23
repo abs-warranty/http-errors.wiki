@@ -1,4 +1,4 @@
-# @abs-warranty/http-errors - v2.0.0
+# @abs-warranty/http-errors - v2.0.1
 
 ## Table of contents
 
