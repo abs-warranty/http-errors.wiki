@@ -1,4 +1,4 @@
-## @abs-warranty/http-errors - v2.0.3
+## @abs-warranty/http-errors - v2.0.4
 
 - [Home](../wiki/Home)
 
